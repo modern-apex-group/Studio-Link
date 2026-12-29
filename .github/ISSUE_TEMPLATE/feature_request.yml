@@ -1,0 +1,40 @@
+name: Feature Request
+description: Suggest a new feature or workflow improvement for StudioLink
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an idea to make **StudioLink** better? Remember StudioLink is **100% free forever, local-first, and zero-tracking**.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Android App UI / Layout
+        - Code Editor & Explorer
+        - Interactive Terminal / Gradle
+        - AI Assistant / CLI Agents
+        - Git / Problems / Logcat / Devices
+        - Android Studio Plugin
+        - Connectivity / Custom WSS Tunnel
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the workflow friction or gap you're running into.
+    validations:
+      required: true
+
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed Solution
+      description: How would you like it to work?
+    validations:
+      required: true
