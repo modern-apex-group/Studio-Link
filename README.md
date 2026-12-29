@@ -4,6 +4,16 @@
 
 StudioLink connects your Android phone or tablet directly to **Android Studio** on your PC over certificate-pinned local Wi-Fi TLS (or your own custom `wss://` tunnel). No cloud accounts, no subscriptions, no ads, and no telemetry — ever.
 
+<p align="center">
+  <a href="assets/studiolink-github-demo-720p.mp4">
+    <img src="assets/studiolink-github-preview.gif" alt="StudioLink Demo Preview" width="800" />
+  </a>
+</p>
+
+<p align="center">
+  ▶ <a href="assets/studiolink-github-demo-720p.mp4"><strong>Watch 720p Demo Video (MP4)</strong></a> &nbsp;•&nbsp; 🌐 <a href="https://modernapexgroup.com/studiolink"><strong>Full HD Walkthrough & Website</strong></a>
+</p>
+
 ---
 
 ## Key Features
