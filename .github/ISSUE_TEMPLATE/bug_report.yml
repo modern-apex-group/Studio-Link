@@ -1,0 +1,78 @@
+name: Bug Report
+description: Report a bug or crash in StudioLink App or StudioLink Plugin
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug in **StudioLink**! Please fill in the details below so we can reproduce and fix it quickly.
+        **Note:** Do not paste private API keys, tokens, or sensitive source code here.
+
+  - type: dropdown
+    id: component
+    attributes:
+      label: Affected Component
+      description: Which part of StudioLink has the issue?
+      options:
+        - StudioLink Android App
+        - StudioLink Android Studio Plugin
+        - Both (App + Plugin / Connection)
+    validations:
+      required: true
+
+  - type: input
+    id: app_version
+    attributes:
+      label: StudioLink Version
+      description: e.g. v1.0.0
+      placeholder: v1.0.0
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Device, OS & Android Studio Version
+      description: Include your phone/tablet model + Android version, PC OS, and Android Studio version.
+      placeholder: "Samsung S26 Ultra (Android 16) / Windows 11 / Android Studio 2026.2"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: transport
+    attributes:
+      label: Connection Mode
+      options:
+        - Local Wi-Fi TLS (LAN)
+        - Custom WSS Tunnel (Tailscale / Cloudflare Tunnel / VPN)
+        - Not connected / Pairing issue
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: Clear step-by-step instructions to trigger the bug.
+      placeholder: |
+        1. Open StudioLink App
+        2. Tap '...'
+        3. See error
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected_actual
+    attributes:
+      label: Expected vs. Actual Behaviour
+      description: What did you expect to happen, and what happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / Screenshots (Optional)
+      description: Paste any relevant Logcat output or StudioLink Activity tab logs (scrub any tokens/secrets first).
+      render: text
