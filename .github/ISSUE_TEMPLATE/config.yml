@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a Security Vulnerability (Private)
+    url: mailto:support@modernapexgroup.com?subject=StudioLink%20Security%20Report
+    about: Please report security issues privately by email instead of opening a public issue.
+  - name: Direct Support (Modern Apex Group LTD)
+    url: https://modernapexgroup.com/contact?topic=support&subject=StudioLink+Support
+    about: Need private help or have a general enquiry? Contact our support team directly.
